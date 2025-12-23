@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - TechCon 2024</title>
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Contact Us</h1>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="contact-info-heading">
+      <h2 id="contact-info-heading">Contact Information</h2>
+      <p>
+        Have questions about TechCon 2024? Reach out to our organizing team using
+        the details below, or send us a message through the contact form.
+      </p>
+
+      <h3>Email</h3>
+      <p>
+        You can email us directly at
+        <a href="mailto:email@example.com">email@example.com</a>.
+      </p>
+
+      <h3>Follow Us on Social Media</h3>
+      <ul class="social-links">
+        <li>
+          <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer">
+            Twitter
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+            Facebook
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+            Instagram
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="location-heading">
+      <h2 id="location-heading">Conference Venue</h2>
+      <p>
+        TechCon 2024 will be held at our main conference center. Use the interactive
+        map below to find directions and explore the surrounding area.
+      </p>
+
+      <div class="map-container">
+        <iframe
+          title="TechCon 2024 Conference Venue Location"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019898993845!2d-122.41941548468156!3d37.774929779759804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c1b0c0b0b%3A0x1234567890abcdef!2sConference%20Center!5e0!3m2!1sen!2sus!4v1700000000000"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+
+    <section aria-labelledby="contact-form-heading">
+      <h2 id="contact-form-heading">Contact Us Form</h2>
+      <p>
+        Prefer to send us a quick message? Fill out the form below and our team
+        will get back to you as soon as possible.
+      </p>
+
+      <form action="#" method="post" novalidate>
+        <!-- Name field -->
+        <div class="form-group">
+          <label for="contact-name">Name</label>
+          <input
+            type="text"
+            id="contact-name"
+            name="contact-name"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <!-- Email field -->
+        <div class="form-group">
+          <label for="contact-email">Email</label>
+          <input
+            type="email"
+            id="contact-email"
+            name="contact-email"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <!-- Message field -->
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea
+            id="contact-message"
+            name="contact-message"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <!-- Submit button -->
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Copyright &copy; 2025 TechCon 2024. All rights reserved.</p>
+  </footer>
+
+  <!-- Basic inline styles to match the rest of the site -->
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    header {
+      background-color: #0b1f33;
+      color: #ffffff;
+      padding: 1rem 1.5rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+      background: #ffffff;
+      color: #000000;
+      padding: 0.5rem 1rem;
+      z-index: 1000;
+    }
+
+    main {
+      padding: 1.5rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+      max-width: 48rem;
+    }
+
+    .social-links {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      color: #0b1f33;
+      font-weight: 600;
+    }
+
+    .social-links a:hover,
+    .social-links a:focus {
+      text-decoration: underline;
+    }
+
+    .map-container {
+      margin-top: 1rem;
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 aspect ratio */
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: 0 0 0 1px #dddddd;
+    }
+
+    .map-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    form {
+      max-width: 32rem;
+      margin-top: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      padding: 0.5rem;
+      border: 1px solid #cccccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      outline: 2px solid #0b1f33;
+      outline-offset: 2px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button[type="submit"] {
+      padding: 0.6rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      background-color: #0b1f33;
+      color: #ffffff;
+      margin-top: 0.5rem;

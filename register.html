@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register for TechCon 2024</title>
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Register for TechCon 2024</h1>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="registration-heading">
+      <h2 id="registration-heading">Attendee Registration</h2>
+      <p>
+        Please complete the form below to register for TechCon 2024. All fields
+        marked with an asterisk (<span aria-hidden="true">*</span>) are required.
+      </p>
+
+      <form action="#" method="post" novalidate>
+        <!-- Name field -->
+        <div class="form-group">
+          <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="full-name"
+            name="full-name"
+            required
+            autocomplete="name"
+          />
+        </div>
+
+        <!-- Email field -->
+        <div class="form-group">
+          <label for="email">Email Address <span aria-hidden="true">*</span></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            autocomplete="email"
+          />
+        </div>
+
+        <!-- Password field -->
+        <div class="form-group">
+          <label for="password">Password <span aria-hidden="true">*</span></label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            minlength="8"
+            autocomplete="new-password"
+          />
+          <small id="password-help">
+            Use at least 8 characters. Include a mix of letters, numbers, and symbols if possible.
+          </small>
+        </div>
+
+        <!-- Confirm password field -->
+        <div class="form-group">
+          <label for="confirm-password">Confirm Password <span aria-hidden="true">*</span></label>
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirm-password"
+            required
+            minlength="8"
+            autocomplete="new-password"
+          />
+        </div>
+
+        <!-- Terms and conditions -->
+        <div class="form-group checkbox-group">
+          <input
+            type="checkbox"
+            id="terms"
+            name="terms"
+            required
+          />
+          <label for="terms">
+            I agree to the <a href="#" title="Read the terms and conditions">terms and conditions</a> of TechCon 2024.
+          </label>
+        </div>
+
+        <!-- Submit button -->
+        <button type="submit">Register Now</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Copyright &copy; 2025 TechCon 2024. All rights reserved.</p>
+  </footer>
+
+  <!-- Basic inline styles to match the rest of the site -->
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    header {
+      background-color: #0b1f33;
+      color: #ffffff;
+      padding: 1rem 1.5rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+      background: #ffffff;
+      color: #000000;
+      padding: 0.5rem 1rem;
+      z-index: 1000;
+    }
+
+    main {
+      padding: 1.5rem;
+    }
+
+    form {
+      max-width: 30rem;
+      margin-top: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      padding: 0.5rem;
+      border: 1px solid #cccccc;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      outline: 2px solid #0b1f33;
+      outline-offset: 2px;
+    }
+
+    small {
+      font-size: 0.85rem;
+      color: #555555;
+      margin-top: 0.25rem;
+    }
+
+    .checkbox-group {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .checkbox-group input[type="checkbox"] {
+      margin-top: 0.25rem;
+    }
+
+    button[type="submit"] {
+      padding: 0.6rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      background-color: #0b1f33;
+      color: #ffffff;
+      margin-top: 0.5rem;
+    }
+
+    button[type="submit"]:hover,
+    button[type="submit"]:focus {
+      background-color: #102845;
+    }
+
+    footer {
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</body>
+</html>
