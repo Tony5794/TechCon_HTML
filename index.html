@@ -4,69 +4,6 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TechCon 2024 - Home</title>
-</head>
-<body>
-  <!-- Skip link for keyboard users -->
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <header>
-    <h1>TechCon 2024</h1>
-
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="schedule.html">Schedule</a></li>
-        <li><a href="register.html">Register</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main-content">
-    <section aria-labelledby="conference-intro-heading">
-      <h2 id="conference-intro-heading">Welcome to TechCon 2024</h2>
-      <p>
-        TechCon 2024 is a global technology conference bringing together
-        developers, designers, innovators, and industry leaders to explore
-        the future of AI, cloud computing, cybersecurity, and more. Join us
-        for inspiring keynotes, hands-on workshops, and networking
-        opportunities with experts from around the world.
-      </p>
-
-      <h3>Watch the TechCon 2024 Promo Video</h3>
-      <p id="promo-video-description">
-        This promotional video provides an overview of the conference themes,
-        keynote speakers, and what you can expect at TechCon 2024.
-      </p>
-
-      <!-- Embedded promotional video with accessibility features -->
-      <video
-        controls
-        aria-describedby="promo-video-description"
-        width="640"
-        height="360"
-        poster="media/techcon-promo-poster.jpg"
-      >
-        <source src="media/techcon-promo.mp4" type="video/mp4" />
-        <track
-          src="media/techcon-promo-en.vtt"
-          kind="subtitles"
-          srclang="en"
-          label="English subtitles"
-          default
-        />
-        <!-- Fallback content for older browsers or assistive tech -->
-        Your browser does not support the video tag.
-        You can
-        <a href="media/techcon-promo.mp4">download the TechCon 2024 promo video</a>
-        to watch it on your device.
-      </video>
-    </section>
-  </main>
-
-  <footer>
-    <p>Copyright &copy; 2025 TechCon 2024. All rights reserved.</p>
-  </footer>
 
   <!-- Basic inline styles for clarity; you can move these to a CSS file later -->
   <style>
@@ -138,5 +75,70 @@
       font-size: 0.9rem;
     }
   </style>
+</head>
+<body>
+  
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>TechCon 2024</h1>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="conference-intro-heading">
+      <h2 id="conference-intro-heading">Welcome to TechCon 2024</h2>
+      <p>
+        TechCon 2024 is a global technology conference bringing together
+        developers, designers, innovators, and industry leaders to explore
+        the future of AI, cloud computing, cybersecurity, and more. Join us
+        for inspiring keynotes, hands-on workshops, and networking
+        opportunities with experts from around the world.
+      </p>
+
+      <h3>Watch the TechCon 2024 Promo Video</h3>
+      <p id="promo-video-description">
+        This promotional video provides an overview of the conference themes,
+        keynote speakers, and what you can expect at TechCon 2024.
+      </p>
+
+      <!-- Embedded promotional video with accessibility features -->
+      <video
+        controls
+        aria-describedby="promo-video-description"
+        width="640"
+        height="360"
+        poster="media/techcon-promo-poster.jpg"
+      >
+        <source src="media/techcon-promo.mp4" type="video/mp4" />
+        <track
+          src="media/techcon-promo-en.vtt"
+          kind="subtitles"
+          srclang="en"
+          label="English subtitles"
+          default
+        />
+        <!-- Fallback content for older browsers or assistive tech -->
+        Your browser does not support the video tag.
+        You can
+        <a href="media/techcon-promo.mp4">download the TechCon 2024 promo video</a>
+        to watch it on your device.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    <p>Copyright &copy; 2025 TechCon 2024. All rights reserved.</p>
+  </footer>
+
+
 </body>
 </html>
